@@ -37,21 +37,26 @@ The initial screen of the app is the monthly calendar event tracker. In this bul
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Monthly Calendar Event Tracker
+* Weekly To-Do List
+* Mood Tracker
+* Habit Tracker
+* Empty Notes
+
 
 #### External services
-* [list which APIs or external services will your app use?]
+* CoreData
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Calendar Tracker(Home), To-Do List, Mood Tracker, Habit Tracker, Empty Notes
 * View Controllers
-  * [list all view controllers you will need]
+  * HomeViewController, ToDoListViewController, MoodViewController, HabitViewController, EmptyNotesViewController
 * Other Classes
-  * [list any other classes you will need]
+  * N/A
 
 #### Data models
-* [list all Firebase data models your app will need]
+* N/A
 
 [Back to top ^](#)
 
@@ -62,24 +67,27 @@ The initial screen of the app is the monthly calendar event tracker. In this bul
 
 #### Week 1
 _planning your app_
-* [goals for the week]
+* brainstorm then finalize iOS app idea.
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* complete paper prototype and create app design in Sketch.
 
 #### Week 3
-* [goals for the week]
+* Layout app foundations and controllers. 
+* Begin Home Page and Weekly To-Do List screens.
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Finish Habit Tracker and Mood Tracker Page. 
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Finish Empty Notes Page.
+* Begin optimizing user interaction and polishing app aesthetics.
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* finish optimizing UI and polishing app design.
+* submit application to App Store.
 
 [Back to top ^](#)
